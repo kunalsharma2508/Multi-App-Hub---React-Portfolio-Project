@@ -37,42 +37,42 @@ const FoodRecipe = ({ onBack }) => {
       
       <div className="mx-auto text-center">
         <button
-          onClick={() => setArea("Indian")}
+          onClick={() => { setArea("Indian"); setInputData(""); }}
           type="button"
           className="btn btn-outline-primary mx-3"
         >
           Indian
         </button>
         <button
-          onClick={() => setArea("Canadian")}
+          onClick={() => { setArea("Canadian"); setInputData(""); }}
           type="button"
           className="btn btn-outline-warning mx-3"
         >
           Canadian
         </button>
         <button
-          onClick={() => setArea("american")}
+          onClick={() => { setArea("american"); setInputData(""); }}
           type="button"
           className="btn btn-outline-light mx-3"
         >
           American
         </button>
         <button
-          onClick={() => setArea("thai")}
+          onClick={() => { setArea("thai"); setInputData(""); }}
           type="button"
           className="btn btn-outline-info mx-3"
         >
           Thai
         </button>
         <button
-          onClick={() => setArea("british")}
+          onClick={() => { setArea("british"); setInputData(""); }}
           type="button"
           className="btn btn-outline-warning mx-3"
         >
           British
         </button>
         <button
-          onClick={() => setArea("russian")}
+          onClick={() => { setArea("russian"); setInputData(""); }}
           type="button"
           className="btn btn-outline-info mx-3"
         >
@@ -92,8 +92,8 @@ const FoodRecipe = ({ onBack }) => {
         }}
       >
         {mealData.map((data) => (
-          <div key={data.idMeal} style={{ textAlign: "center" }}>
-            <div>
+          <div key={data.idMeal} style={{ textAlign: "center", margin: "15px" }}>
+            <div className="hover_effect">
               <img
                 src={data.strMealThumb}
                 alt=""

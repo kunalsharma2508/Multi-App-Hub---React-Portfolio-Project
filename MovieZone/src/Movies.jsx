@@ -71,10 +71,8 @@ const Movies = () => {
           justifyContent: "center",
           alignItems: "center",
           flexWrap: "wrap",
-          // gap: "2rem",
           textAlign: "center",
           width: "1300px",
-          // backgroundColor:'yellow',
           margin: "auto",
           marginTop: "1.5rem",
         }}

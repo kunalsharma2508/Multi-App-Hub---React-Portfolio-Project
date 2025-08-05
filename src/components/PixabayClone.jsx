@@ -79,7 +79,7 @@ const PixabayImages = () => {
       <div className="flex">
         {imageData.map((image) => (
           <div key={image.id}>
-            <div className="item">
+            <div className="item hover_effect">
               <img src={image.largeImageURL} alt="Loading" />
             </div>
           </div>
