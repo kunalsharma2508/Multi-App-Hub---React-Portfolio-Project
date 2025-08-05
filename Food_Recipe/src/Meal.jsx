@@ -34,7 +34,7 @@ const Meal = () => {
     <>
       <div className="mx-auto text-center">
         <button
-          onClick={() => setArea("Indian")}
+          onClick={() => setArea("indian")}
           type="button"
           className="btn btn-outline-primary mx-3"
         >
